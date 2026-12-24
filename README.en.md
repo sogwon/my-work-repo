@@ -63,7 +63,7 @@ Say something like "You don't need to record things like this." The AI agent wri
 ## FAQ
 
 **What do I do the next day?**
-Choose **Codex** in the app, start a new chat in the same project, and talk to it. You don't need to download the guide again. Don't delete the `GUIDE.md` file in your folder, because the AI agent reads it again later.
+Choose **Codex** in the app, start a new chat in the same project, and talk to it. You don't need to download the guide again. The AI agent deletes the `GUIDE.md` file it used for setup once setup is finished.
 
 **Where is my information stored?**
 In the folder on your computer. To answer you, though, the AI agent sends what you type and the content of the files it reads to the company that runs the AI service: OpenAI for Codex, Anthropic for Claude. Check your company's rules on using AI before you add company material.

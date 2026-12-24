@@ -72,7 +72,6 @@ Do not ask about the following during setup. Each one is recorded in the "Setup 
 
 ```
 {{repository name}}/
-├── GUIDE.md             This guide (keep it unchanged, later sessions read it)
 ├── AGENTS.md            Repository rules (the first file you read)
 ├── CLAUDE.md            Two-line file that imports AGENTS.md
 ├── README.md            Folder table and how to back up
@@ -108,6 +107,10 @@ Do not connect Git during setup unless the user asks for it. Tell the user two t
 
 * Ask the user for one thing that happened today and run the full loop once: journal draft, approval, journal entry, `TODO.md` update.
 * Check that every folder has exactly one index file (`README.md`) and that no relative link is broken.
+
+### 5. Remove this guide
+
+When the checks pass, delete `GUIDE.md` from the folder and tell the user that setup is finished and the file is no longer needed. No question is needed for this one file. From then on `AGENTS.md` and the skills are the only rules. Nothing in the folder may link to `GUIDE.md` as a local file. If setup is not finished, keep the file until it is.
 
 ## Connecting GitHub (optional)
 
@@ -183,7 +186,7 @@ This folder is not connected to GitHub, so a deleted or overwritten file cannot 
 
 ## Setup left for later
 
-When one of these moments comes, finish the user's request first, then ask once. Where a line says to ask before, do that instead. When it is settled, or the user declines, delete the line. Delete this section when it is empty. The details are in [GUIDE.md](GUIDE.md), under the section named in each line.
+When one of these moments comes, finish the user's request first, then ask once. Where a line says to ask before, do that instead. When it is settled, or the user declines, delete the line. Delete this section when it is empty. The details are in the setup guide at <https://raw.githubusercontent.com/sogwon/my-work-repo/main/GUIDE.en.md>, under the section named in each line. Download it to a temporary place outside this folder, read only that section, and do not save it here. If it differs from the rules in this file, this file wins. If you cannot open it, tell the user and leave the line for later.
 
 * GitHub backup: when the user asks about backup, undo, or a second computer. (Connecting GitHub)
 * Gmail and Google Calendar connection: the first time the user asks for a journal from mail or calendar. Ask before reading here too, since nothing can be read without it. (.agents/skills/work-journal-run/SKILL.md)
@@ -653,7 +656,7 @@ Add these only after the basic setup has settled and only when the user's work c
 
 ## Rules to keep
 
-These are the rules most often broken. The link and secrets rules are also in the `AGENTS.md` template, because after setup later sessions read `AGENTS.md` first and open this guide only for a section it names. If you add a rule here, add it to the template too.
+These are the rules most often broken. The link and secrets rules are also in the `AGENTS.md` template, because after setup later sessions read `AGENTS.md` and open this guide online only for a section it names. If you add a rule here, add it to the template too.
 
 * Never guess content into the journal. If you cannot verify an event or a conversation, do not record it. Ask the user.
 * Show a draft and get approval before writing to the journal. Do not re-edit entries the user has edited.
