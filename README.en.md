@@ -21,8 +21,7 @@ You can connect it at the start or at any time later. Tell the AI agent `I want 
 ## What you need
 
 * A Windows, macOS, or Linux computer
-* A paid [ChatGPT](https://chatgpt.com/pricing) plan (Plus or higher)
-* A free [GitHub](https://github.com/signup) account (optional)
+* A [ChatGPT](https://chatgpt.com/pricing) Plus plan or higher
 
 ## Get started
 

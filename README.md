@@ -21,8 +21,7 @@ GitHub 계정이 없어도 시작할 수 있지만, 연결하면 다음과 같�
 ## 준비물
 
 * Windows, macOS, Linux 컴퓨터
-* [ChatGPT](https://chatgpt.com/pricing) 유료 구독(Plus 이상)
-* [GitHub](https://github.com/signup) 무료 계정(선택)
+* [ChatGPT](https://chatgpt.com/pricing) Plus 이상 구독
 
 ## 시작하기
 
