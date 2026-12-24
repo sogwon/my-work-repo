@@ -32,7 +32,7 @@ GitHub 계정이 없어도 시작할 수 있지만, 연결하면 다음과 같�
 4. **아래 문장을 복사해 입력합니다.** AI 에이전트가 가이드를 직접 내려받아 작업합니다.
 
    ```
-   https://raw.githubusercontent.com/sogwon/my-work-repo/main/GUIDE.md 파일을 내용 그대로 이 폴더에 GUIDE.md로 내려받고, 그 가이드대로 제 업무 저장소를 만들어 주세요.
+   https://sogwon.github.io/my-work-repo/GUIDE.md 파일을 내용 그대로 이 폴더에 GUIDE.md로 내려받고, 그 가이드대로 제 업무 저장소를 만들어 주세요.
    ```
 
 AI 에이전트가 저장소 이름, 이름, 회사, 역할을 물어봅니다. 답하면 필요한 파일을 모두 만듭니다. 파일을 내려받거나 만들어도 되는지 묻는 창이 나오면 내용을 확인하고 허용합니다. 입력창 아래의 권한 메뉴가 **Approve for me**이면 이런 요청을 다른 AI가 대신 검토합니다. 직접 확인하고 싶으면 **Ask for approval**로 바꿉니다.

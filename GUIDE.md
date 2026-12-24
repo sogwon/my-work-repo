@@ -9,7 +9,7 @@
 새 폴더를 만들고, 컴퓨터의 폴더를 읽고 쓸 수 있는 AI 에이전트(예: ChatGPT 데스크톱 앱의 Codex, Codex CLI, Claude Code)에서 그 폴더를 연 뒤 다음과 같이 요청한다. Git과 GitHub는 없어도 된다.
 
 ```
-https://raw.githubusercontent.com/sogwon/my-work-repo/main/GUIDE.md 파일을 내용 그대로 이 폴더에 GUIDE.md로 내려받고, 그 가이드대로 제 업무 저장소를 만들어 주세요.
+https://sogwon.github.io/my-work-repo/GUIDE.md 파일을 내용 그대로 이 폴더에 GUIDE.md로 내려받고, 그 가이드대로 제 업무 저장소를 만들어 주세요.
 ```
 
 아래 `Instructions for the AI agent`부터는 이 요청을 받은 AI 에이전트가 읽는 내용이다.
@@ -89,7 +89,7 @@ Do not ask about the following during setup. Each one is recorded in the "Setup 
 ```
 
 * Use the contents under [File contents](#file-contents) as they are, and fill only the `{{ }}` placeholders with the user's answers.
-* If `GUIDE.md` is not in the folder yet, download <https://raw.githubusercontent.com/sogwon/my-work-repo/main/GUIDE.md> and save it there exactly as it is. Use a download command, not a web-reading tool that returns a summary. If the download fails, tell the user and ask them to save the file into the folder.
+* If `GUIDE.md` is not in the folder yet, download <https://sogwon.github.io/my-work-repo/GUIDE.md> and save it there exactly as it is. Use a download command, not a web-reading tool that returns a summary. If the download fails, tell the user and ask them to save the file into the folder.
 * Create `.gitignore` and `.gitattributes` only when GitHub is connected.
 * If the folder already holds the `README.md` and `LICENSE` that came with this guide, replace that `README.md` with the user's own and delete that `LICENSE`. If it holds any other files, leave them alone and ask the user about them.
 * Codex and most other agent tools read `AGENTS.md`. `CLAUDE.md` exists only so that Claude Code, which reads `CLAUDE.md`, gets the same rules. Write the rules in `AGENTS.md` only.

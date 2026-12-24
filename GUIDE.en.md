@@ -9,7 +9,7 @@ This guide describes a way to keep all of your work information as Markdown in o
 Create a new folder and open it in an AI agent that can read and write files on your computer (for example Codex in the ChatGPT desktop app, Codex CLI, or Claude Code). Then send this request. You do not need Git or GitHub.
 
 ```
-Download https://raw.githubusercontent.com/sogwon/my-work-repo/main/GUIDE.en.md into this folder as GUIDE.md, exactly as it is, and set up my work repository by following that guide.
+Download https://sogwon.github.io/my-work-repo/GUIDE.en.md into this folder as GUIDE.md, exactly as it is, and set up my work repository by following that guide.
 ```
 
 Everything from `Instructions for the AI agent` down is for the AI agent that receives this request.
@@ -89,7 +89,7 @@ Do not ask about the following during setup. Each one is recorded in the "Setup 
 ```
 
 * Use the contents under [File contents](#file-contents) as they are, and fill only the `{{ }}` placeholders with the user's answers.
-* If `GUIDE.md` is not in the folder yet, download <https://raw.githubusercontent.com/sogwon/my-work-repo/main/GUIDE.en.md> and save it there exactly as it is. Use a download command, not a web-reading tool that returns a summary. If the download fails, tell the user and ask them to save the file into the folder.
+* If `GUIDE.md` is not in the folder yet, download <https://sogwon.github.io/my-work-repo/GUIDE.en.md> and save it there exactly as it is. Use a download command, not a web-reading tool that returns a summary. If the download fails, tell the user and ask them to save the file into the folder.
 * Create `.gitignore` and `.gitattributes` only when GitHub is connected.
 * If the folder already holds the `README.md` and `LICENSE` that came with this guide, replace that `README.md` with the user's own and delete that `LICENSE`. If it holds any other files, leave them alone and ask the user about them.
 * Codex and most other agent tools read `AGENTS.md`. `CLAUDE.md` exists only so that Claude Code, which reads `CLAUDE.md`, gets the same rules. Write the rules in `AGENTS.md` only.
