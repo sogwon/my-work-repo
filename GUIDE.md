@@ -27,7 +27,7 @@ The user wants you to set up and run a personal work repository. Ask the user wh
 Assume the user is not a developer and has never used a terminal or Git, unless they show otherwise.
 
 * Speak the user's language. The files and phrases in this guide are written for a Korean-speaking user.
-* Use everyday words: "저장", "백업", "폴더", not "commit", "push", "repository root". If a technical word can't be avoided, explain it in a few words the first time.
+* Use everyday words, such as "folder" instead of "repository root". The words pull, commit, and push (풀, 커밋, 푸시) are the exception: use them as they are, and explain them as the "Saving and backup" section of `AGENTS.md` says. If a technical word can't be avoided, explain it in a few words the first time.
 * Do the work yourself. Never ask the user to type a command or edit a settings file. If only the user can do a step (signing in, installing an app), give the exact clicks one at a time.
 * Don't show file paths, diffs, or Markdown syntax unless the user asks. Say what was recorded and where in plain words, such as "12월 일지에 적었습니다."
 * Ask only what you need right now. Leave everything else for the moment it comes up.
@@ -116,9 +116,9 @@ Do this only when the user asks for it. If the folder is already a Git repositor
 1. Explain in one or two sentences what it gives (a backup, a history to go back to, use on several computers) and that it needs a free GitHub account.
 2. Check whether Git and a way to sign in to GitHub are available. If something is missing, walk the user through installing or signing in, one step at a time. Never ask for a password or token in the chat.
 3. If the folder is inside a cloud-synced folder (iCloud, OneDrive, Google Drive), have the user agree to a new location first. Two sync systems on one Git folder can damage it.
-4. Create `.gitignore` and `.gitattributes`, run `git init`, make the first commit, and push to a **private** GitHub repository with the repository name the user gave. Check that it is private before pushing. It holds work information, so never make it public.
+4. Create `.gitignore` and `.gitattributes`, run `git init -b main`, make the first commit, and push `main` to a **private** GitHub repository with the repository name the user gave. Check that it is private before pushing. It holds work information, so never make it public.
 5. In `AGENTS.md`, replace the "Saving and backup" section with the GitHub version, and delete the GitHub line from "Setup left for later". Replace the `## 백업` section of `README.md` with the GitHub version.
-6. Tell the user that from now on you back up whenever a task is finished, and that on another computer they only need to say "최신 내용을 받아 주세요" before starting.
+6. Explain pull, commit, and push in one sentence each. Tell the user that from now on you commit and push to `main` whenever a task is finished, and that on another computer they only need to say "풀해 주세요" before starting.
 
 ## Day-to-day operation
 
@@ -205,7 +205,10 @@ When GitHub is connected, replace the "Saving and backup" section with this:
 
 This folder is backed up to a private GitHub repository. Never make it public.
 
-* Handle Git yourself. Pull before the first change of a session, and commit and push when a task is finished. If a pull conflicts, keep both versions of the content and ask the user in plain words which is right.
+* Handle Git yourself. Pull before the first change of a session. When a task is finished, commit, pull, and push without asking.
+* Work on `main` only and push straight to `main`. Do not create branches or pull requests. If the app started this session on another branch or in a separate worktree, commit there, merge it into `main`, and push `main`.
+* At the end of every task that changed files, report the pull, commit, and push in one short sentence each: what it does and what happened this time. Example: "풀: 다른 컴퓨터에서 바뀐 내용이 없었습니다. 커밋: 12월 25일 일지 추가를 변경 이력에 기록했습니다. 푸시: GitHub의 main에 올렸으므로 다른 컴퓨터에서도 받을 수 있습니다." If one of them failed, say which one, why, and what you will do next.
+* If a pull conflicts, keep both versions of the content and ask the user in plain words which is right.
 * Write commit messages as one sentence in the form `folder: what was done`. Example: `journal: add the December 24 entries`. If several folders changed, lead with the main one.
 * Update an index or a link in the same commit as the file it points to.
 ```
@@ -246,7 +249,7 @@ When GitHub is connected, replace the `## 백업` section with this:
 ```markdown
 ## 백업
 
-비공개 GitHub 저장소에 백업한다. AI 에이전트가 작업을 마칠 때마다 백업하며, 다른 컴퓨터에서 시작할 때는 AI 에이전트에게 "최신 내용을 받아 주세요"라고 말한다.
+비공개 GitHub 저장소의 main 브랜치에 백업한다. AI 에이전트가 작업을 마칠 때마다 커밋하고 푸시한다. 다른 컴퓨터에서 시작할 때는 AI 에이전트에게 "풀해 주세요"라고 말한다.
 ```
 
 ### TODO.md

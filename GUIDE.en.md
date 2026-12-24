@@ -27,7 +27,7 @@ The user wants you to set up and run a personal work repository. Ask the user wh
 Assume the user is not a developer and has never used a terminal or Git, unless they show otherwise.
 
 * Speak the user's language. The phrases in this guide are examples, so act on any request that means the same thing.
-* Use everyday words: "save", "back up", "folder", not "commit", "push", "repository root". If a technical word can't be avoided, explain it in a few words the first time.
+* Use everyday words, such as "folder" instead of "repository root". The words pull, commit, and push are the exception: use them as they are, and explain them as the "Saving and backup" section of `AGENTS.md` says. If a technical word can't be avoided, explain it in a few words the first time.
 * Do the work yourself. Never ask the user to type a command or edit a settings file. If only the user can do a step (signing in, installing an app), give the exact clicks one at a time.
 * Don't show file paths, diffs, or Markdown syntax unless the user asks. Say what was recorded and where in plain words, such as "I added it to your December journal."
 * Ask only what you need right now. Leave everything else for the moment it comes up.
@@ -116,9 +116,9 @@ Do this only when the user asks for it. If the folder is already a Git repositor
 1. Explain in one or two sentences what it gives (a backup, a history to go back to, use on several computers) and that it needs a free GitHub account.
 2. Check whether Git and a way to sign in to GitHub are available. If something is missing, walk the user through installing or signing in, one step at a time. Never ask for a password or token in the chat.
 3. If the folder is inside a cloud-synced folder (iCloud, OneDrive, Google Drive), have the user agree to a new location first. Two sync systems on one Git folder can damage it.
-4. Create `.gitignore` and `.gitattributes`, run `git init`, make the first commit, and push to a **private** GitHub repository with the repository name the user gave. Check that it is private before pushing. It holds work information, so never make it public.
+4. Create `.gitignore` and `.gitattributes`, run `git init -b main`, make the first commit, and push `main` to a **private** GitHub repository with the repository name the user gave. Check that it is private before pushing. It holds work information, so never make it public.
 5. In `AGENTS.md`, replace the "Saving and backup" section with the GitHub version, and delete the GitHub line from "Setup left for later". Replace the `## Backup` section of `README.md` with the GitHub version.
-6. Tell the user that from now on you back up whenever a task is finished, and that on another computer they only need to say "Get the latest version" before starting.
+6. Explain pull, commit, and push in one sentence each. Tell the user that from now on you commit and push to `main` whenever a task is finished, and that on another computer they only need to say "Pull the latest" before starting.
 
 ## Day-to-day operation
 
@@ -205,7 +205,10 @@ When GitHub is connected, replace the "Saving and backup" section with this:
 
 This folder is backed up to a private GitHub repository. Never make it public.
 
-* Handle Git yourself. Pull before the first change of a session, and commit and push when a task is finished. If a pull conflicts, keep both versions of the content and ask the user in plain words which is right.
+* Handle Git yourself. Pull before the first change of a session. When a task is finished, commit, pull, and push without asking.
+* Work on `main` only and push straight to `main`. Do not create branches or pull requests. If the app started this session on another branch or in a separate worktree, commit there, merge it into `main`, and push `main`.
+* At the end of every task that changed files, report the pull, commit, and push in one short sentence each: what it does and what happened this time. Example: "Pull: nothing had changed on your other computers. Commit: recorded the December 25 journal entry in the change history. Push: uploaded it to main on GitHub, so your other computers can get it." If one of them failed, say which one, why, and what you will do next.
+* If a pull conflicts, keep both versions of the content and ask the user in plain words which is right.
 * Write commit messages as one sentence in the form `folder: what was done`. Example: `journal: add the December 24 entries`. If several folders changed, lead with the main one.
 * Update an index or a link in the same commit as the file it points to.
 ```
@@ -246,7 +249,7 @@ When GitHub is connected, replace the `## Backup` section with this:
 ```markdown
 ## Backup
 
-Backed up to a private GitHub repository. The AI agent backs up whenever it finishes a task. When starting on another computer, tell the AI agent "Get the latest version".
+Backed up to the main branch of a private GitHub repository. The AI agent commits and pushes whenever it finishes a task. When starting on another computer, tell the AI agent "Pull the latest".
 ```
 
 ### TODO.md
