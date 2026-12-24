@@ -6,7 +6,7 @@
 
 ## 사용 방법
 
-새 폴더를 만들고, 컴퓨터의 폴더를 읽고 쓸 수 있는 AI 에이전트(예: Claude 데스크톱 앱의 Code 탭, Claude Code CLI, Codex CLI)에서 그 폴더를 연 뒤 다음과 같이 요청한다. Git과 GitHub는 없어도 된다.
+새 폴더를 만들고, 컴퓨터의 폴더를 읽고 쓸 수 있는 AI 에이전트(예: ChatGPT 데스크톱 앱의 Codex, Codex CLI, Claude Code)에서 그 폴더를 연 뒤 다음과 같이 요청한다. Git과 GitHub는 없어도 된다.
 
 ```
 https://raw.githubusercontent.com/sogwon/my-work-repo/main/GUIDE.md 파일을 내용 그대로 이 폴더에 GUIDE.md로 내려받고, 그 가이드대로 제 업무 저장소를 만들어 주세요.
@@ -78,8 +78,8 @@ Do not ask about the following during setup. Each one is recorded in the "Setup 
 ├── README.md            Folder table and how to back up
 ├── TODO.md              Open to-dos from the journal
 ├── LINKS.md             Links from the journal, grouped by work area
-├── .claude/skills/work-journal-writing/SKILL.md    Journal skill
-├── .claude/skills/work-journal-run/SKILL.md        Drafts the journal from Gmail and Google Calendar
+├── .agents/skills/work-journal-writing/SKILL.md    Journal skill
+├── .agents/skills/work-journal-run/SKILL.md        Drafts the journal from Gmail and Google Calendar
 ├── journal/YYYY/YYYY-MM.md                          Work journal (one file per month)
 ├── projects/README.md, projects/_template/README.md, projects/_archive/
 ├── meetings/README.md, meetings/_template.md, meetings/YYYY/
@@ -92,8 +92,9 @@ Do not ask about the following during setup. Each one is recorded in the "Setup 
 * If `GUIDE.md` is not in the folder yet, download <https://raw.githubusercontent.com/sogwon/my-work-repo/main/GUIDE.md> and save it there exactly as it is. Use a download command, not a web-reading tool that returns a summary. If the download fails, tell the user and ask them to save the file into the folder.
 * Create `.gitignore` and `.gitattributes` only when GitHub is connected.
 * If the folder already holds the `README.md` and `LICENSE` that came with this guide, replace that `README.md` with the user's own and delete that `LICENSE`. If it holds any other files, leave them alone and ask the user about them.
-* `CLAUDE.md` exists separately because Claude Code reads `CLAUDE.md` and other agent tools read `AGENTS.md`. Write the rules in `AGENTS.md` only.
-* The two journal skills sit in `.claude/skills/` because Claude Code loads skills from there. If you are another agent, keep the same paths. `AGENTS.md` links to the files, so open and follow them whenever you handle the journal.
+* Codex and most other agent tools read `AGENTS.md`. `CLAUDE.md` exists only so that Claude Code, which reads `CLAUDE.md`, gets the same rules. Write the rules in `AGENTS.md` only.
+* The two journal skills sit in `.agents/skills/` because Codex loads skills from there. If you are another agent, keep the same paths. `AGENTS.md` links to the files, so open and follow them whenever you handle the journal.
+* Codex may need approval to download a file, to change anything under `.agents/`, or to use Git. Request it the normal way, and if the user has to answer, say in one plain sentence what it is for. Do not move the skills elsewhere or ask for full access to avoid it.
 * Create this year's `journal/YYYY/` folder and this month's journal file, and point the shortcut in `TODO.md` at today's date.
 
 ### 3. Explain backup
@@ -138,7 +139,7 @@ The table shows what to do for each kind of request. The detailed rules are in `
 | "프로젝트가 끝났습니다" | Run the four-step project wrap-up |
 | "GitHub로 백업하고 싶어요" | Follow [Connecting GitHub](#connecting-github-optional) |
 
-Record what you learn while working without being asked. Facts about companies, people, contracts, and costs, and links to source documents, go into the matching topic file in `reference/`. For a procedure the user will repeat (filling in a form, a regular check), propose turning it into a skill under `.claude/skills/`. Do not create a separate wiki folder for knowledge.
+Record what you learn while working without being asked. Facts about companies, people, contracts, and costs, and links to source documents, go into the matching topic file in `reference/`. For a procedure the user will repeat (filling in a form, a regular check), propose turning it into a skill under `.agents/skills/`. Do not create a separate wiki folder for knowledge.
 
 ## File contents
 
@@ -169,9 +170,9 @@ When answering a question or handling a task, consult the root documents first (
 
 ## Work journal
 
-Journal writing and the journal file format follow [`.claude/skills/work-journal-writing/SKILL.md`](.claude/skills/work-journal-writing/SKILL.md). Read that file before any journal work if it is not already loaded. Add journal instructions to that file only, never to this one.
+Journal writing and the journal file format follow [`.agents/skills/work-journal-writing/SKILL.md`](.agents/skills/work-journal-writing/SKILL.md). Read that file before any journal work if it is not already loaded. Add journal instructions to that file only, never to this one.
 
-When the user asks for a journal from mail or calendar, or says "일지 작성" without pasting anything, follow [`.claude/skills/work-journal-run/SKILL.md`](.claude/skills/work-journal-run/SKILL.md). It covers only what to read and in what order.
+When the user asks for a journal from mail or calendar, or says "일지 작성" without pasting anything, follow [`.agents/skills/work-journal-run/SKILL.md`](.agents/skills/work-journal-run/SKILL.md). It covers only what to read and in what order.
 
 ## Saving and backup
 
@@ -185,7 +186,7 @@ This folder is not connected to GitHub, so a deleted or overwritten file cannot 
 When one of these moments comes, finish the user's request first, then ask once. Where a line says to ask before, do that instead. When it is settled, or the user declines, delete the line. Delete this section when it is empty. The details are in [GUIDE.md](GUIDE.md), under the section named in each line.
 
 * GitHub backup: when the user asks about backup, undo, or a second computer. (Connecting GitHub)
-* Gmail and Google Calendar connection: the first time the user asks for a journal from mail or calendar. Ask before reading here too, since nothing can be read without it. (.claude/skills/work-journal-run/SKILL.md)
+* Gmail and Google Calendar connection: the first time the user asks for a journal from mail or calendar. Ask before reading here too, since nothing can be read without it. (.agents/skills/work-journal-run/SKILL.md)
 * Place for binary files: the first time an xlsx, pdf, or large image has to be kept. (Place for binary files)
 * Document writing rules: the first time the user asks for a company document. Ask before writing it, so it follows the rules. (Document writing rules)
 * Collaboration guidelines: the first time the user asks for a draft or review of a message, request, or report to someone. (Collaboration guidelines)
@@ -193,7 +194,7 @@ When one of these moments comes, finish the user's request first, then ask once.
 ## Common tasks
 
 * While working, add facts worth reusing (companies, people, contracts, costs, links to source documents) to the matching topic file in `reference/`, or create a new file, without waiting for the user to ask.
-* Once the same procedure has been repeated three times or more, propose turning it into a skill under `.claude/skills/`.
+* Once the same procedure has been repeated three times or more, propose turning it into a skill under `.agents/skills/`.
 * When the user corrects your work, write the pattern as a rule in this file or in the matching skill, not in your own memory. Agent memory stays on one device and is not synced, so a rule kept there is unknown to the other devices and to scheduled tasks.
 ````
 
@@ -394,7 +395,7 @@ Write people's names in meeting notes without job titles.
 ---
 ```
 
-### .claude/skills/work-journal-writing/SKILL.md
+### .agents/skills/work-journal-writing/SKILL.md
 
 `````markdown
 ---
@@ -534,7 +535,7 @@ After the last block, ask briefly whether to add the draft to the journal (for e
 * Put each rule in the one section it belongs to, and point to it from other sections with the section name. Before adding a rule, search this file for an existing rule on the same matter and extend that one.
 `````
 
-### .claude/skills/work-journal-run/SKILL.md
+### .agents/skills/work-journal-run/SKILL.md
 
 `````markdown
 ---
@@ -646,7 +647,7 @@ Add these only after the basic setup has settled and only when the user's work c
 * Year-level record files: if the user often needs to see one kind of journal record across a whole year, keep a file in `journal/YYYY/`. Examples: `contract.md` (summary of each signed contract's term, amount, and main conditions, with the approval document link), `trips-and-events.md` (costly business trips and events), `annual-status.md` (links to business reports, closing figures, and business plans). When you create such a file, add a rule to the journal skill saying which journal items must also be added to it.
 * Tracking files: if open items have to be managed against an external ledger, first mark the status on the records you already keep (for example `(received …, completed …)` on each line of `contract.md`) and answer from those marks. Keep a separate snapshot file in the root only when a scheduled task or a skill refreshes it. A snapshot that nobody refreshes goes stale within weeks and then misleads, because root files are read first. If you keep one, write the source link and the last checked date at the top, delete items as they are handled, and delete the file itself once nothing refreshes it.
 * Automatic journal runs: once the user is happy with the drafts of the `work-journal-run` skill, a scheduled task can run it on weekday evenings. Nobody is there to approve a draft, so set this up only after the user agrees in advance to skip that step, and write that agreement into the skill. The scheduled task needs the same Gmail and Google Calendar connections and access to this folder.
-* Skills for repeated tasks: turn tasks with a fixed sequence, such as expense claims, application forms, and regular link checks, into `.claude/skills/<name>/SKILL.md`.
+* Skills for repeated tasks: turn tasks with a fixed sequence, such as expense claims, application forms, and regular link checks, into `.agents/skills/<name>/SKILL.md`.
 
 ## Rules to keep
 
