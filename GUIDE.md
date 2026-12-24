@@ -2,17 +2,17 @@
 
 * 최종 작성일: 2026-12-25
 
-업무 정보 전체를 폴더 하나에 마크다운으로 기록하고, AI 에이전트가 그 폴더의 규칙을 읽어 일지, 할 일, 회의록, 프로젝트, 참고 자료를 관리하는 방식을 설명한다. 이 문서는 사람이 읽는 설명서가 아니라 AI 에이전트에게 주는 작업 지시서다. 사람이 읽는 설명은 이 가이드를 내려받은 곳의 README에 있다.
+업무 정보 전체를 폴더 하나에 마크다운으로 기록하고, AI 에이전트가 그 폴더의 규칙을 읽어 일지, 할 일, 회의록, 프로젝트, 참고 자료를 관리하는 방식을 설명합니다. 이 문서는 사람이 읽는 설명서가 아니라 AI 에이전트에게 주는 작업 지시서입니다. 사람이 읽는 설명은 이 가이드를 내려받은 곳의 README에 있습니다.
 
 ## 사용 방법
 
-새 폴더를 만들고, 컴퓨터의 폴더를 읽고 쓸 수 있는 AI 에이전트(예: ChatGPT 데스크톱 앱의 Codex, Codex CLI, Claude Code)에서 그 폴더를 연 뒤 다음과 같이 요청한다. Git과 GitHub는 없어도 된다.
+새 폴더를 만들고, 컴퓨터의 폴더를 읽고 쓸 수 있는 AI 에이전트(예: ChatGPT 데스크톱 앱의 Codex, Codex CLI, Claude Code)에서 그 폴더를 연 뒤 다음과 같이 요청합니다. Git과 GitHub는 없어도 됩니다.
 
 ```
 https://raw.githubusercontent.com/sogwon/my-work-repo/main/GUIDE.md 파일을 내용 그대로 이 폴더에 GUIDE.md로 내려받고, 그 가이드대로 제 업무 저장소를 만들어 주세요.
 ```
 
-아래 `Instructions for the AI agent`부터는 이 요청을 받은 AI 에이전트가 읽는 내용이다.
+아래 `Instructions for the AI agent`부터는 이 요청을 받은 AI 에이전트가 읽는 내용입니다.
 
 ---
 
@@ -231,7 +231,7 @@ See [AGENTS.md](AGENTS.md).
 ````markdown
 # {{저장소 이름}}
 
-{{이름}}의 업무 저장소다. AI 에이전트에게 말하면 AI 에이전트가 이 폴더의 파일을 정리한다.
+{{이름}}의 업무 저장소입니다. AI 에이전트에게 말하면 AI 에이전트가 이 폴더의 파일을 정리합니다.
 
 | 폴더 | 용도 | 규칙 |
 |------|------|------|
@@ -244,7 +244,7 @@ See [AGENTS.md](AGENTS.md).
 
 ## 백업
 
-이 폴더는 이 컴퓨터에만 있다. 일주일에 한 번 폴더 전체를 외장 디스크나 클라우드 드라이브에 복사한다.
+이 폴더는 이 컴퓨터에만 있습니다. 일주일에 한 번 폴더 전체를 외장 디스크나 클라우드 드라이브에 복사합니다.
 ````
 
 When GitHub is connected, replace the `## 백업` section with this:
@@ -252,7 +252,7 @@ When GitHub is connected, replace the `## 백업` section with this:
 ```markdown
 ## 백업
 
-비공개 GitHub 저장소의 main 브랜치에 백업한다. AI 에이전트가 작업을 마칠 때마다 커밋하고 푸시한다. 다른 컴퓨터에서 시작할 때는 AI 에이전트에게 "풀해 주세요"라고 말한다.
+비공개 GitHub 저장소의 main 브랜치에 백업합니다. AI 에이전트가 작업을 마칠 때마다 커밋하고 푸시합니다. 다른 컴퓨터에서 시작할 때는 AI 에이전트에게 "풀해 주세요"라고 말합니다.
 ```
 
 ### TODO.md
@@ -260,13 +260,13 @@ When GitHub is connected, replace the `## 백업` section with this:
 ```markdown
 # Todo
 
-일지(journal)의 미완료 Todo 항목을 모은 목록이다. 날짜는 해당 일지의 날짜 섹션을 기준으로 한다. 완료한 항목은 삭제한다. 완료하지 못한 채 끝난 항목은 아래 기한 만료 섹션이나 취소 섹션에 둔다. 우선순위가 높은 항목은 맨 위 우선 섹션에 둔다.
+일지(journal)의 미완료 Todo 항목을 모은 목록입니다. 날짜는 해당 일지의 날짜 섹션을 기준으로 합니다. 완료한 항목은 삭제합니다. 완료하지 못한 채 끝난 항목은 아래 기한 만료 섹션이나 취소 섹션에 둡니다. 우선순위가 높은 항목은 맨 위 우선 섹션에 둡니다.
 
-바로 가기: [오늘 일지](journal/YYYY/YYYY-MM.md#month-d)
+바로 가기: [오늘 일지](journal/YYYY/YYYY-MM.md#m월-d일)
 
 ## YYYY
 
-* [YYYY-MM-DD](journal/YYYY/YYYY-MM.md#month-d): 할 일을 한 문장으로 쓴다. [검토할 문서](https://example.com)
+* [YYYY-MM-DD](journal/YYYY/YYYY-MM.md#m월-d일): 할 일을 한 문장으로 씁니다. [검토할 문서](https://example.com)
 ```
 
 Create the `## 우선`, `## 기한 만료`, and `## 취소` sections only when the first item for each appears.
@@ -276,7 +276,7 @@ Create the `## 우선`, `## 기한 만료`, and `## 취소` sections only when t
 ```markdown
 # 업무 링크 모음
 
-업무 내용별로 분류한다. 각 항목의 날짜는 다음 줄에 둔다.
+업무 내용별로 분류합니다. 각 항목의 날짜는 다음 줄에 둡니다.
 
 ## 목차
 
@@ -338,7 +338,7 @@ Build `reference/README.md`, `projects/README.md`, `meetings/README.md`, `meetin
 ```markdown
 # 프로젝트 이름 (한글 제목)
 
-프로젝트의 목적을 한 줄로 쓴다.
+프로젝트의 목적을 한 줄로 씁니다.
 
 * 상태: 진행 (진행/보류/완료)
 * 기간: YYYY-MM ~
@@ -349,13 +349,13 @@ Build `reference/README.md`, `projects/README.md`, `meetings/README.md`, `meetin
 
 ## 관련 링크
 
-* 일지: [YYYY-MM-DD](../../journal/YYYY/YYYY-MM.md#month-d)
+* 일지: [YYYY-MM-DD](../../journal/YYYY/YYYY-MM.md#m월-d일)
 * 회의록·산출물: 이 폴더 안의 파일
 * 외부 문서: [제목](https://example.com)
 
 ## 메모
 
-작업 메모와 초안을 적는다.
+작업 메모와 초안을 적습니다.
 ```
 
 ### meetings/_template.md
@@ -363,25 +363,25 @@ Build `reference/README.md`, `projects/README.md`, `meetings/README.md`, `meetin
 ```markdown
 # 회의명
 
-* 일지: [YYYY-MM-DD](../../journal/YYYY/YYYY-MM.md#month-d)
+* 일지: [YYYY-MM-DD](../../journal/YYYY/YYYY-MM.md#m월-d일)
 * 장소: (회의실·화상 등, 없으면 줄 삭제)
 * 참석자: 이름, 이름, 이름
 
 ## 안건
 
-* 이 회의에서 다루기로 한 주제를 적는다.
+* 이 회의에서 다루기로 한 주제를 적습니다.
 
 ## 논의 내용
 
-안건별로 소제목을 나눠 정리한다. 발언자가 중요하면 이름을 남긴다.
+안건별로 소제목을 나눠 정리합니다. 발언자가 중요하면 이름을 남깁니다.
 
 ## 결정 사항
 
-* 결정된 사항만 한 줄씩 적는다. 보류·미결 사항은 "(보류)"를 붙여 구분한다.
+* 결정된 사항만 한 줄씩 적습니다. 보류·미결 사항은 "(보류)"를 붙여 구분합니다.
 
 ## 액션 아이템
 
-* 담당자 — 할 일 (기한). 일지 Todo 규칙에 따라 journal과 TODO.md에도 반영한다.
+* 담당자 — 할 일 (기한). 일지 Todo 규칙에 따라 journal과 TODO.md에도 반영합니다.
 
 ## 참고
 
@@ -395,8 +395,8 @@ Write people's names in meeting notes without job titles.
 ```markdown
 # Scratch
 
-임시로 텍스트를 편집하는 파일이다. 무엇이든 붙여 넣고 자유롭게 쓴다.
-정리된 내용은 알맞은 폴더(journal, reference 등)로 옮기고, 여기에 남은 내용은 언제든지 지워도 된다.
+임시로 텍스트를 편집하는 파일입니다. 무엇이든 붙여 넣고 자유롭게 씁니다.
+정리된 내용은 알맞은 폴더(journal, reference 등)로 옮기고, 여기에 남은 내용은 언제든지 지워도 됩니다.
 
 ---
 ```
@@ -464,6 +464,7 @@ Text the user pastes is usually one of the following.
 ## Writing the sentences
 
 * Write at most 3 sentences per topic, in one paragraph. Three is the upper limit. If there is little to say, write one or two sentences, and do not pad to reach three. Keep only what will be looked at again: decisions, figures, deadlines, agreements, follow-ups.
+* Write Korean journal and Todo sentences in 합니다체 (`보냈습니다`, `확인합니다`), and do not mix in 해라체 (`보냈다`) or noun endings (`보냄`).
 * Use the name of the person who actually acted as the subject, and refer to the user in the first person. Do not add job titles.
 * Lay out a report and the conversation about it like this. The first-level bullet holds only the content of the report. The user's feedback and the reply to it each take one sub-item. Links and Todos go below.
 * Leave out closing thanks, statements that someone simply agreed, a bare mention that something was approved, clauses giving the purpose or background of a request, and repetition of what the previous sentence already said.
@@ -483,9 +484,9 @@ After the last block, ask briefly whether to add the draft to the journal (for e
 
 ### Structure
 
-* The file is `journal/YYYY/YYYY-MM.md`. Its title is the full month name, like `# July` or `# December`. Date entries are sections in the form `## July 1`, added in chronological (ascending) order.
-* Shorten the long month names to Jan, Feb, Aug, Sept, Oct, Nov, and Dec, and leave short months such as March and May as they are. This goes for date section titles (`## Dec 2`), English dates in the body and in Todo sentences, and the `(completed: Dec 1)` markings of a Todo. Write a month the same way every time, because other files link to the date sections with anchors such as `#dec-2`.
-* "오늘 업무를 시작합니다" → add a `## <Month> <D>` section for today. If the file does not exist, create it with a `# <Month>` title. Point the `오늘 일지` shortcut at the top of `TODO.md` to that section.
+* The file is `journal/YYYY/YYYY-MM.md`. Its title is the month in Korean, like `# 7월` or `# 12월`. Date entries are sections in the form `## 7월 1일`, added in chronological (ascending) order.
+* Write every date in the body, in Todo sentences, and in Todo status markings the same way: `12월 2일`, without a leading zero. Other files link to the date sections with anchors such as `#12월-2일`, so do not vary the form.
+* "오늘 업무를 시작합니다" → add a `## M월 D일` section for today. If the file does not exist, create it with a `# M월` title. Point the `오늘 일지` shortcut at the top of `TODO.md` to that section.
 * Do not add topic headings (`###`) inside a date section. Use bullets only. Do not mix different matters in one bullet. Gather the same matter on the same day under one bullet.
 * A first-level item starts with `* `, and a sub-item starts with `- ` indented two spaces.
 * Order sub-items as follow-up conversation, links, then Todo. The Todo comes last.
@@ -500,16 +501,16 @@ After the last block, ask briefly whether to add the draft to the journal (for e
 ### Example
 
 ```markdown
-# December
+# 12월
 
-## Dec 2
+## 12월 2일
 
-* 김철수가 11월 16일~27일 정기 보고를 보냈다.
+* 김철수가 11월 16일~27일 정기 보고를 보냈습니다.
   - [개발실 업무보고 2026-12-02](https://example.com/report)
-* 박영희에게 최근 문자 발송 변경 사항을 공유하고 계열사 두 곳도 점검해 달라고 요청했다.
+* 박영희에게 최근 문자 발송 변경 사항을 공유하고 계열사 두 곳도 점검해 달라고 요청했습니다.
   - [개발실 정기보고 2026-11-18](https://example.com/doc)
-  - Todo: 박영희에게 계열사 두 곳의 문자 발송 점검 결과를 받는다.
-* 이민수가 인증 방식 변경을 제때 전달받지 못했다고 말했다.
+  - Todo: 박영희에게 계열사 두 곳의 문자 발송 점검 결과를 받습니다.
+* 이민수가 인증 방식 변경을 제때 전달받지 못했다고 말했습니다.
 ```
 
 ## Todos and TODO.md
@@ -517,12 +518,12 @@ After the last block, ask briefly whether to add the draft to the journal (for e
 * If a matter needs follow-up, add `- Todo:` as a sub-item of that bullet. If not, do not write a Todo line at all.
 * Do not write, as body sentences, what the other person said they would check or report, or what the user promised to do. Remove that sentence and put the same content in `- Todo:`. Removing it without leaving a Todo is not allowed. Phrase the other person's task as something the user receives or confirms (get X's results on …, confirm that X did …). If a Todo for the same matter already exists, do not create another.
 * When you add a Todo, add the same item to `TODO.md` in the root. In `TODO.md`, write the date as a link to that journal date section and sort with the latest date on top. If there is a document or site to review, append its link to the item.
-  - Format: `* [2026-07-10](journal/2026/2026-07.md#july-10): 제안 결과를 확인한다.`
-  - The anchor is the date section title in lowercase with spaces replaced by hyphens. (`## July 10` → `#july-10`, `## Dec 10` → `#dec-10`)
+  - Format: `* [2026-07-10](journal/2026/2026-07.md#7월-10일): 제안 결과를 확인합니다.`
+  - The anchor is the date section title with spaces replaced by hyphens. (`## 7월 10일` → `#7월-10일`)
 * When the user says something is for tomorrow, they are raising its priority, not setting a deadline. Write a deadline only when the user sets one separately.
-* For a Todo the user calls high priority, append `(high priority)` to the journal's `- Todo:` and place it in the `## 우선` section at the top of `TODO.md`.
-* Whenever a new item is added to the journal, search the existing Todos. If one is now done, append `(completed: Month Day)` to it and delete the item from `TODO.md`.
-* A Todo that ended without being completed falls into one of two cases. If the deadline passed and it no longer needs doing, append `(expired: Month Day)`. If the user decided to drop it, append `(cancelled: Month Day)`. The date of `expired` is the day the deadline passed. In `TODO.md`, move the item to the `## 기한 만료` or `## 취소` section and add one sentence giving the reason.
+* For a Todo the user calls high priority, append `(우선)` to the journal's `- Todo:` and place it in the `## 우선` section at the top of `TODO.md`.
+* Whenever a new item is added to the journal, search the existing Todos. If one is now done, append `(완료: M월 D일)` to it and delete the item from `TODO.md`.
+* A Todo that ended without being completed falls into one of two cases. If the deadline passed and it no longer needs doing, append `(기한 만료: M월 D일)`. If the user decided to drop it, append `(취소: M월 D일)`. The date of `기한 만료` is the day the deadline passed. In `TODO.md`, move the item to the `## 기한 만료` or `## 취소` section and add one sentence giving the reason.
 * When you delete a bullet that has an open Todo, delete it from `TODO.md` as well.
 
 ## Links and LINKS.md
@@ -651,7 +652,7 @@ Guidelines to check:
 Add these only after the basic setup has settled and only when the user's work calls for them. Do not create them at the start.
 
 * Year-level record files: if the user often needs to see one kind of journal record across a whole year, keep a file in `journal/YYYY/`. Examples: `contract.md` (summary of each signed contract's term, amount, and main conditions, with the approval document link), `trips-and-events.md` (costly business trips and events), `annual-status.md` (links to business reports, closing figures, and business plans). When you create such a file, add a rule to the journal skill saying which journal items must also be added to it.
-* Tracking files: if open items have to be managed against an external ledger, first mark the status on the records you already keep (for example `(received …, completed …)` on each line of `contract.md`) and answer from those marks. Keep a separate snapshot file in the root only when a scheduled task or a skill refreshes it. A snapshot that nobody refreshes goes stale within weeks and then misleads, because root files are read first. If you keep one, write the source link and the last checked date at the top, delete items as they are handled, and delete the file itself once nothing refreshes it.
+* Tracking files: if open items have to be managed against an external ledger, first mark the status on the records you already keep (for example `(접수: …, 완료: …)` on each line of `contract.md`) and answer from those marks. Keep a separate snapshot file in the root only when a scheduled task or a skill refreshes it. A snapshot that nobody refreshes goes stale within weeks and then misleads, because root files are read first. If you keep one, write the source link and the last checked date at the top, delete items as they are handled, and delete the file itself once nothing refreshes it.
 * Automatic journal runs: once the user is happy with the drafts of the `work-journal-run` skill, a scheduled task can run it on weekday evenings. Nobody is there to approve a draft, so set this up only after the user agrees in advance to skip that step, and write that agreement into the skill. The scheduled task needs the same Gmail and Google Calendar connections and access to this folder.
 * Skills for repeated tasks: turn tasks with a fixed sequence, such as expense claims, application forms, and regular link checks, into `.agents/skills/<name>/SKILL.md`.
 
