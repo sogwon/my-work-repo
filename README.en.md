@@ -32,7 +32,7 @@ You can connect it at the start or at any time later. Tell the AI agent `I want 
 4. **Copy and send the sentence below.** The AI agent downloads the guide and does the work.
 
    ```
-   Download https://sogwon.github.io/my-work-repo/GUIDE.en.md into this folder as GUIDE.md, exactly as it is, and set up my work repository by following that guide.
+   Download https://raw.githubusercontent.com/sogwon/my-work-repo/main/GUIDE.en.md into this folder as GUIDE.md, exactly as it is, and set up my work repository by following that guide.
    ```
 
 The AI agent asks for a repository name, your name, your company, and your role. Once you answer, it creates all the files you need. If a window asks whether it may download or create files, check what it says and allow it. When the permissions menu below the message box is set to **Approve for me**, another AI reviews these requests for you. To review them yourself, change it to **Ask for approval**.
