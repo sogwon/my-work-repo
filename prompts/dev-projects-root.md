@@ -14,7 +14,7 @@
 개인 개발 프로젝트 루트 폴더를 만들어 줘. 루트는 일반 폴더이고, 각 하위 프로젝트는 독립된 git repo이며 GitHub에 따로 올린다.
 
 입력값
-- 루트 경로: {ROOT_PATH} (예: ~/Code/{루트명})
+- 루트 폴더 이름: {ROOT_NAME} (홈 폴더 기준. 루트 경로는 ~/{ROOT_NAME}이 된다)
 - 하위 프로젝트 목록: 이름, 스택, 한 줄 설명
   - 이름: 소문자-하이픈 영문
   - 스택: unity | godot | native 중 하나
@@ -24,8 +24,8 @@
 - 공개 범위: private (기본값)
 
 절차
-1. 입력값이 빠졌으면 먼저 묻는다. 이름, 스택, GitHub 계정은 추측하지 않는다.
-2. 루트 폴더를 만든다. 루트에는 git init을 하지 않는다. 루트에 AGENTS.md, README.md, PROJECTS.md를 만든다. 내용은 "루트 파일 템플릿"을 따른다.
+1. 입력값이 빠졌으면 먼저 묻는다. 루트 폴더 이름, 프로젝트 이름, 스택, GitHub 계정은 추측하지 않는다.
+2. 홈 폴더 바로 아래에 루트 폴더 ~/{ROOT_NAME}을 만든다. 루트에는 git init을 하지 않는다. 루트에 AGENTS.md, README.md, PROJECTS.md를 만든다. 내용은 "루트 파일 템플릿"을 따른다.
 3. 하위 프로젝트마다 다음을 한다.
    a. 폴더를 만들고 git init -b main을 실행한다.
    b. README.md, AGENTS.md, .gitignore, .env.example을 "하위 프로젝트 파일 템플릿"으로 만든다.
